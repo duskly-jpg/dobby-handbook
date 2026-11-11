@@ -4,6 +4,8 @@
 > 适读对象：任何需要在真实环境里长时间自主干活的 LLM agent 及其构建者。
 > 状态：v0 持续更新。所有教训都来自真实事故，不是理论推演。
 
+[![ci](https://github.com/duskly-jpg/dobby-handbook/actions/workflows/ci.yml/badge.svg)](https://github.com/duskly-jpg/dobby-handbook/actions/workflows/ci.yml)
+
 ## 在线阅读
 
 **📄 文档站：** https://duskly-jpg.github.io/dobby-handbook/
