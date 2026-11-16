@@ -41,6 +41,16 @@ If you are searching for any of these, you are in the right place:
 - self-improvement loop for agents without gradient access (eval → classify → train → regression)
 - GDPval / GDPx-style evaluation on a zero budget
 
+## 相关项目（同一套纪律的落地现场）
+
+课本不是孤本，每个方法论都有在役仓库背书：
+
+- [`huandou`](https://github.com/duskly-jpg/huandou) — Android 客户端（37 类无 Gradle 构建链，验证纪律的实测现场）
+- [`huandou-attest`](https://github.com/duskly-jpg/huandou-attest) — Key Attestation 验签后端（夹具三层 / 真机回归的实证仓库）
+- [`offense-lab`](https://github.com/duskly-jpg/offense-lab) — 授权攻防靶场（「判分只认物证」「多裁判评审」的方法论出处）
+- [`data-agent`](https://github.com/duskly-jpg/data-agent) — NL→SQL 查数 agent（幻觉治理四道闸 + 三裁判 fail-closed）
+- [`cloud-infra`](https://github.com/duskly-jpg/cloud-infra) — 边缘服务通用组件（部署断言闸门的工程化落地）
+
 ## License
 
 MIT
